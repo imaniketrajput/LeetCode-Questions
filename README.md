@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2301-match-substring-after-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 | [2409-count-days-spent-together](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2409-count-days-spent-together) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [2810-faulty-keyboard](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2810-faulty-keyboard) |
@@ -250,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2164-sort-even-and-odd-indices-independently](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 | [2389-longest-subsequence-with-limited-sum](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2389-longest-subsequence-with-limited-sum) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -341,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1832-check-if-the-sentence-is-pangram](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1857-largest-color-value-in-a-directed-graph](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/1857-largest-color-value-in-a-directed-graph) |
 | [2007-find-original-array-from-doubled-array](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2007-find-original-array-from-doubled-array) |
+| [2301-match-substring-after-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 | [2374-node-with-highest-edge-score](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2374-node-with-highest-edge-score) |
 | [2747-count-zero-request-servers](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -1054,4 +1057,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2097-valid-arrangement-of-pairs) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
