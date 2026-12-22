@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3734-lexicographically-smallest-palindromic-permutation-greater-than-target](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3734-lexicographically-smallest-palindromic-permutation-greater-than-target) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3983-subsequence-after-one-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Array
 |  |
 | ------- |
@@ -322,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3876-construct-uniform-parity-array-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3886-sum-of-sortable-integers](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3903-smallest-stable-index-i](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3904-smallest-stable-index-ii) |
 | [3934-smallest-unique-subarray](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3934-smallest-unique-subarray) |
@@ -404,6 +407,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3501-maximize-active-section-with-trade-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3532-path-existence-queries-in-a-graph-i](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3532-path-existence-queries-in-a-graph-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3934-smallest-unique-subarray](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3934-smallest-unique-subarray) |
 ## Union-Find
 |  |
@@ -490,6 +494,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3886-sum-of-sortable-integers](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3886-sum-of-sortable-integers) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Sliding Window
 |  |
@@ -585,6 +590,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/imaniketrajput/LeetCode-Questions/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Bit Manipulation
 |  |
 | ------- |
